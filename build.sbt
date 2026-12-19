@@ -10,7 +10,7 @@ lazy val root = (project in file("."))
     name := "otoroshi-api-portal",
     scalacOptions ++= Seq("-deprecation", "-feature", "-unchecked"),
     libraryDependencies ++= Seq(
-      "fr.maif" %% "otoroshi" % "18.2.0" % "provided",
+      "fr.maif" %% "otoroshi" % "18.3.0" % "provided",
       munit % Test
     )
   )
